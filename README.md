@@ -38,7 +38,7 @@ Tager en csv fil med cvr numre og navne, og henter XBRL Filer fo 5 år, udtrækk
 `python cvr_find_and_extract_xbrl.py --input data\Virksomheder.csv --outdir out\virk`
 
 ---
-## Udtræk oplysninger til fælles "Statement" fil IKKE FÆRDIG
+## Udtræk oplysninger til fælles "Statement" fil
 Tager "long"-versionerne af csv udtrækket ovenover (konkurs og ikke konkurs) og laver en "Statement.csv" fil samler de to lister, og kun har de relevante regnkabstal
 
 ```
