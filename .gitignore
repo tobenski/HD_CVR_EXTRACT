@@ -1,0 +1,18 @@
+# Ignore all .log files
+*.log
+
+# Ignore a specific file
+test.txt
+
+# Ignore build output
+dist/
+
+# Ignore Data 
+data/
+
+# Ignore Output
+out/
+
+# Ignore system files
+.venv/
+chrome-profile/
